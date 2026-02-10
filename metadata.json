@@ -1,0 +1,7 @@
+{
+  "name": "Suno - Language Companion",
+  "description": "A friendly voice-based AI companion for language learning practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
